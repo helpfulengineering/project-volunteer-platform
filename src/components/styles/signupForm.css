@@ -64,15 +64,13 @@
   -moz-appearance: none;
 
   /* Custom arrow using inline SVG as background */
-  background-image: url("data:image/svg+xml,%3Csvg width='14' height='8' viewBox='0 0 14 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L7 7L13 1' stroke='%23c7c7c1' stroke-width='2'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='currentColor' d='m7 10l5 5l5-5z' stroke-width='2' stroke='currentColor'/%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 16px center;
-  background-size: 14px 8px;
-
+  background-size: 24px 24px;
   padding-right: 40px;
   cursor: pointer;
   border-radius: 10px;
-  border: 0.5px solid rgb(180, 178, 178);
   min-height: 56px;
   font-size: 1rem;
   box-sizing: border-box;
@@ -80,12 +78,24 @@
   background-color: transparent; 
 }
 
-/* multi-select remove arrow */
-.signup-form select.custom-form-control[multiple] {
-  background-image: none;
-  height: 56px;
+.custom-select-wrapper .custom-select__control {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath fill='currentColor' d='m7 10l5 5l5-5z' stroke-width='2' stroke='currentColor' /%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 24px 24px;
+  padding-right: 40px;
+  cursor: pointer;
+  border-radius: 10px;
   min-height: 56px;
-  padding-right: 24px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  color: inherit;
+  background-color: transparent; 
+}
+
+/* remove the default indicator separator */
+.custom-select-wrapper .custom-select__indicator-separator {
+  display: none;
 }
 
 /* Placeholder style for select */

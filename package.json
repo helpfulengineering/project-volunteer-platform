@@ -14,6 +14,7 @@
   "dependencies": {
     "@auth0/auth0-react": "^2.3.0",
     "@aws-amplify/ui-react": "^6.5.5",
+    "@iconify/react": "^6.0.0",
     "@types/react-bootstrap": "^0.32.37",
     "@types/react-modal": "^3.16.3",
     "@types/react-router-dom": "^5.3.3",

@@ -40,6 +40,12 @@ export const customSelectStyles: StylesConfig<{ value: string; label: string }, 
     marginLeft: 6,
     marginRight: 2,
   }),
+  dropdownIndicator: () => ({
+  display: 'none',
+}),
+  indicatorSeparator: () => ({
+  display: 'none',
+}),
   menu: (base) => ({
     ...base,
     zIndex: 9999,

@@ -8,6 +8,9 @@ import { SignupFormProps } from "../types/formTypes";
 import { customSelectStyles } from "./styles/selectStyles";
 import "./styles/signupForm.css";
 
+
+
+
 // Setup skills options for react-select
 const skillOptions = skills.map((skill) => ({
   value: skill,
@@ -154,6 +157,8 @@ const SignupForm: React.FC<SignupFormProps> = ({
                 styles={customSelectStyles}
                 closeMenuOnSelect={false}
                 required
+                classNamePrefix="custom-select"
+                className="custom-select-wrapper"
               />
               <small className="form-text">
                 Start typing to filter and select multiple languages.
@@ -178,6 +183,8 @@ const SignupForm: React.FC<SignupFormProps> = ({
                 styles={customSelectStyles}
                 closeMenuOnSelect={false}
                 required
+                classNamePrefix="custom-select"
+                className="custom-select-wrapper"
               />
               <small className="form-text">
                 Start typing to filter and select multiple skills.

@@ -3,7 +3,6 @@ import { useAuth0 } from "@auth0/auth0-react";
 import DownArrow from "./DownArrow.tsx";
 import helpfulIcon from "../assets/helpful_icon.png";
 import profileIcon from "../assets/profile_icon.png";
-import SignupButton from "../auth0/signup";
 import LogoutButton from "../auth0/logout";
 import LoginButton from "../auth0/login";
 import "./styles/Header.css";
@@ -12,8 +11,8 @@ interface HeaderProps {
   onProfileClick?: () => void;
 }
 
-const Header: React.FC<HeaderProps> = ({ onProfileClick }) => {
-  const { isAuthenticated, isLoading, user } = useAuth0();
+const Header: React.FC<HeaderProps> = () => {
+  const { isAuthenticated, user } = useAuth0();
 
 const menuRef = useRef<HTMLDivElement>(null);
 
@@ -51,18 +50,6 @@ useEffect(() => {
         </div>
 
         <div className="nav-buttons">
-          {/* {!isLoading && !isAuthenticated && (
-            <>
-              <LoginButton />
-              <SignupButton />
-            </>
-          )}
-
-          {!isLoading && isAuthenticated && (
-            <>
-              <LogoutButton />
-            </>
-          )} */}
           <div className="nav-buttons">
             <button className="login-button header-button">Shop Now</button>
             <button className="header-button bg-gray">Donate</button>

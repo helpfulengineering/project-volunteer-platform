@@ -1,0 +1,110 @@
+.project-header h2 {
+  font-size: 1.5rem;
+  margin: 0 0 1rem;
+  color: #000000;
+}
+
+.project-description {
+  text-align: left;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.skills-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.skills-label {
+  font-size: 1.3rem;
+  font-weight: 650;
+  margin-right: 0.5rem;
+  white-space: nowrap;
+}
+
+.skills-boxes {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.skill-box {
+  background-color: #ffffff;
+  border: 1px solid #000;
+  border-radius: 8px;
+  padding: 0.75rem 1.25rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.project-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 2rem;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: #000;
+}
+
+.stat-label {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #000000;
+}
+
+.progress-bar-wrapper {
+  margin-bottom: 2rem;
+}
+
+.progress-bar-bg {
+  width: 100%;
+  height: 16px;
+  background-color: #d9d9d9;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background-color: #64a640;
+  transition: width 0.3s ease-in-out;
+}
+
+.progress-label {
+  font-size: 1.1rem;
+  color: #000000;
+  text-align: left;
+}
+
+.button-wrapper {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.join-button {
+  background-color: #64a640;
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.join-button:hover {
+  background-color: #4e8c30;
+}

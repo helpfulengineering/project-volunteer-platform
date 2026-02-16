@@ -1,0 +1,35 @@
+.project-view-content {
+  flex-grow: 1;
+  padding: 2rem;
+  box-sizing: border-box;
+  color: #000;
+  height: auto;
+  overflow-y: visible;
+}
+
+.project-section {
+  background-color: #ffffff;
+  border: 1px solid #86909C;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  min-height: 150px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
